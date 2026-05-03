@@ -1,47 +1,47 @@
 Conceptos básicos de JavaScript – Semana 3 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Diana Arismendy
+Fecha: 03/05/2026
+Nombre de la rama: Diana_Arismendy
 
 Responde con tus propias palabras.
 
 1. ¿Qué es JavaScript?
 
-Respuesta:
+Respuesta: Es un lenguaje de programación que permite crear lógica, interactividad y funcionalidades en aplicaciones web y también en el servidor.
 
 2. ¿Qué permite hacer Node.js en esta clase?
 
-Respuesta:
+Respuesta: Permite ejecutar código JavaScript fuera del navegador, directamente en la computadora, usando la terminal.
 
 3. ¿Qué hace el comando node algoritmo-verificacion.js?
 
-Respuesta:
+Respuesta: Ejecuta el archivo llamado algoritmo-verificacion.js y muestra el resultado del programa en la consola.
 
 4. ¿Qué es una variable?
 
-Respuesta:
+Respuesta: Es un espacio en la memoria donde se almacena un dato que puede ser utilizado o modificado en el programa.
 
 5. ¿Para qué se usa const?
 
-Respuesta:
+Respuesta: Se usa para declarar variables cuyo valor no puede cambiar después de ser asignado
 
 6. ¿Para qué se usa let?
 
-Respuesta:
+Respuesta: Se usa para declarar variables cuyo valor puede cambiar durante la ejecución del programa.
 
 7. ¿Qué significa if?
 
-Respuesta:
+Respuesta: Es una estructura condicional que permite ejecutar un bloque de código si se cumple una condición.
 
 8. ¿Qué significa else?
 
-Respuesta:
+Respuesta: Es la parte de una estructura condicional que se ejecuta cuando la condición del if no se cumple.
 
 9. ¿Por qué una decisión en programación se parece a una decisión responsable en internet?
 
-Respuesta:
+Respuesta: Porque en ambos casos se analiza una condición antes de actuar, evaluando si algo es correcto o seguro antes de tomar una decisión.
 
 10. ¿Cómo se relaciona este ejercicio con la verificación de información?
 
-Respuesta:
+Respuesta: Se relaciona porque el programa evalúa si una información ha sido verificada antes de permitir compartirla, promoviendo el uso responsable de la información.
